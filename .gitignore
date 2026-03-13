@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Certificates
+certs/*.pem
+certs/*-key.pem
+
+# macOS
+.DS_Store
