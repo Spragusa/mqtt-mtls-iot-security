@@ -1,4 +1,4 @@
-# Secure MQTT IoT Pipeline with mTLS
+# Secure MQTT IoT Pipeline with Mutual TLS Device Authentication
 
 This project demonstrates how to secure an IoT MQTT pipeline using TLS encryption and mutual TLS (mTLS) device authentication.
 
@@ -50,8 +50,3 @@ Result: mTLS adds negligible overhead while providing strong device authenticati
 - TLS / mTLS
 - OpenSSL
 - Paho MQTT
-
-## Author
-
-Sam Sprague  
-Portland, Oregon
